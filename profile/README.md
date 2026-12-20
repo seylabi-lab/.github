@@ -11,7 +11,7 @@ We develop physics-informed machine learning, surrogate modeling and uncertainty
 - Physics-informed neural networks and neural operators for wave propagation
 - Sequence-model (LSTM) surrogates for uncertainty quantification
 - Ensemble Kalman inversion, Bayesian inference and data assimilation
-- Seismic risk of spent nuclear fuel storage, advanced reactors, buried structures and tunnels
+- Seismic risk of critical civil infrastructure systems
 - Fiber-optic (DAS) subsurface imaging and physics-based earthquake simulation
 
 ## Code and data
